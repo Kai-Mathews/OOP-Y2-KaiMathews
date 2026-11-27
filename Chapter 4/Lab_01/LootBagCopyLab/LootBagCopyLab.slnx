@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LootBagCopyLab/LootBagCopyLab.vcxproj" Id="b9b8faea-68f9-4da6-be95-7cb032acd1c0" />
+</Solution>
