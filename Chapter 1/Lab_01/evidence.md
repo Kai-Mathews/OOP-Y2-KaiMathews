@@ -21,6 +21,8 @@ Incremental lets you go through each step of the build as it runs, rebuild clean
 ## B — Input recovery
 
 Explain the different jobs of state reset and input removal (two sentences):
+state reset, resets the state.
+Input removal, removes the input. 👍
 
 ## D — Pointer trace
 

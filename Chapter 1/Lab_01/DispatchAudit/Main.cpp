@@ -1,1 +1,8 @@
-// Write your own implementation for the published practical specification.
+#include <iostream>
+#include "Dispatch.h"
+
+int main()
+{
+	Dispatch::printHeading();	
+	return 0;
+}
