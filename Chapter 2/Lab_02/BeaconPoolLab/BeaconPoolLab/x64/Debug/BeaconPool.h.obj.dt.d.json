@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\kkmat\\documents\\oop-y2-kaimathews\\chapter 2\\lab_02\\beaconpoollab\\beaconpoollab\\beaconpool.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\kkmat\\documents\\oop-y2-kaimathews\\chapter 2\\lab_02\\beaconpoollab\\beaconpoollab\\beacon.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
