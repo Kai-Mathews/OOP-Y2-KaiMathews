@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="EnemyMemoryWaveLab/EnemyMemoryWaveLab.vcxproj" />
+  <Project Path="EnemyMemoryWaveLab/EnemyMemoryWaveLab.vcxproj" Id="b4e06c9d-e5ee-45c2-94cf-3cf9cb816016" />
 </Solution>

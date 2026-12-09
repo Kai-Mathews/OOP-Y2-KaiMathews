@@ -20,11 +20,13 @@ void Enemy::takeDamage(int t_amount) {
 	}
 }
 
-int Enemy::health() const {
+int Enemy::health() const 
+{
 	return m_health;
 }
 
-bool Enemy::isAlive() const {
+bool Enemy::isAlive() const 
+{
 	if (m_health > 0)
 	{
 		return true;

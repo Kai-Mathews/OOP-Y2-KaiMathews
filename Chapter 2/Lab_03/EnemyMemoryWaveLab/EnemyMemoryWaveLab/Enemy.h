@@ -16,4 +16,4 @@ private:
 	int m_health{MAX_HEALTH};
 };
 
-#endif // ! ENEMY_H
+#endif

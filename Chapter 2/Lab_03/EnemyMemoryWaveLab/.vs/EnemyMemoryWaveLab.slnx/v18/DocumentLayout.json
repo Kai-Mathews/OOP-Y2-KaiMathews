@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|solutionrelative:EnemyMemoryWaveLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|solutionrelative:EnemyMemoryWaveLab\\EnemyWave.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|solutionrelative:EnemyMemoryWaveLab\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|solutionrelative:EnemyMemoryWaveLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4E06C9D-E5EE-45C2-94CF-3CF9CB816016}|EnemyMemoryWaveLab\\EnemyMemoryWaveLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -38,66 +38,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EnemyWave.h",
-              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.h",
-              "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\EnemyWave.h",
-              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.h",
-              "RelativeToolTip": "EnemyMemoryWaveLab\\EnemyWave.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-10-13T09:16:59.256Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Enemy.h",
-              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.h",
-              "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\Enemy.h",
-              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.h",
-              "RelativeToolTip": "EnemyMemoryWaveLab\\Enemy.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-10-13T09:16:48.626Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "EnemyWave.cpp",
               "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.cpp",
               "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\EnemyWave.cpp",
               "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.cpp",
               "RelativeToolTip": "EnemyMemoryWaveLab\\EnemyWave.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-10-13T09:16:35.455Z",
+              "WhenOpened": "2026-12-09T21:52:06.548Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Enemy.cpp",
               "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.cpp",
               "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\Enemy.cpp",
               "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.cpp",
               "RelativeToolTip": "EnemyMemoryWaveLab\\Enemy.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-13T09:16:24.747Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Main.cpp",
               "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Main.cpp",
               "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\Main.cpp",
               "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Main.cpp",
               "RelativeToolTip": "EnemyMemoryWaveLab\\Main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-13T09:15:29.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnemyWave.h",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.h",
+              "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\EnemyWave.h",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\EnemyWave.h",
+              "RelativeToolTip": "EnemyMemoryWaveLab\\EnemyWave.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-13T09:16:59.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy.h",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.h",
+              "RelativeDocumentMoniker": "EnemyMemoryWaveLab\\Enemy.h",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 2\\Lab_03\\EnemyMemoryWaveLab\\EnemyMemoryWaveLab\\Enemy.h",
+              "RelativeToolTip": "EnemyMemoryWaveLab\\Enemy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-13T09:16:48.626Z",
               "EditorCaption": ""
             }
           ]

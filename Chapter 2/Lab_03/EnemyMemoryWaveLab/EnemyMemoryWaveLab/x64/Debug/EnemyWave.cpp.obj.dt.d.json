@@ -3,7 +3,10 @@
     "Data": {
         "Source": "c:\\users\\kkmat\\documents\\oop-y2-kaimathews\\chapter 2\\lab_03\\enemymemorywavelab\\enemymemorywavelab\\enemywave.cpp",
         "ProvidedModule": "",
-        "Includes": [],
+        "Includes": [
+            "c:\\users\\kkmat\\documents\\oop-y2-kaimathews\\chapter 2\\lab_03\\enemymemorywavelab\\enemymemorywavelab\\enemywave.h",
+            "c:\\users\\kkmat\\documents\\oop-y2-kaimathews\\chapter 2\\lab_03\\enemymemorywavelab\\enemymemorywavelab\\enemy.h"
+        ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
     }
