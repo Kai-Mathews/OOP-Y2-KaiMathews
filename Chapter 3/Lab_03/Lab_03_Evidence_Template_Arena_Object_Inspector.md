@@ -25,9 +25,12 @@ Complete this file as you work. Short answers and relevant console excerpts are 
 ## 02 · Shared virtual behaviour
 
 **Which class is abstract, and why?**  
+virtual void report() const = 0;
+it equals to 0.
 [one sentence]
 
-**What does `EliteGuard` inherit from `Guard`?**  
+**What does `EliteGuard` inherit from `Guard`?**
+health
 [one sentence]
 
 **Shared behaviour output:**
@@ -37,11 +40,13 @@ Complete this file as you work. Short answers and relevant console excerpts are 
 ```
 
 **Why can `selected->report()` call the correct function for all three objects?**  
+it has pointers pointing to them
 [one sentence]
 
 ## 03 · Checked Guard views
 
 Before running, predict what `readGuardHealth` returns:
+60
 
 | Argument | My prediction | Actual |
 |---|---|---|
@@ -51,10 +56,12 @@ Before running, predict what `readGuardHealth` returns:
 | `nullptr` | [complete] | [complete] |
 
 **Why must the cast result be checked before calling `health()`?**  
+Because it is accessing another classes funcitons
 [one sentence]
 
 **Does a successful cast create a new Guard object or owner?**  
-[yes/no and one sentence]
+Yes, since it is accessing health with the guard needs.
+[yes and one sentence]
 
 ## 04 · Exact types
 
@@ -79,16 +86,17 @@ Before running, predict what `readGuardHealth` returns:
 ```
 
 **What does a failed checked `Guard const&` conversion do, and which exception is caught?**  
+it does nothing, std::bad_cast const& is caught
 [one sentence]
 
 ## 06 · Mixed selection
 
 **Predictions (before running):**
 
-- Guard-compatible objects: [complete]
-- Exact Guard objects: [complete]
-- Empty selection result: [complete]
-- Positive count with null array result: [complete]
+- Guard-compatible objects: 2[complete]
+- Exact Guard objects: 1[complete]
+- Empty selection result: 0[complete]
+- Positive count with null array result: -1[complete]
 
 **Actual output:**
 
