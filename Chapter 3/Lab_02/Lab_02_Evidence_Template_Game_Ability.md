@@ -47,35 +47,40 @@ The first version of `GameAbility::activate()` is **not virtual**. A `GameAbilit
 
 My prediction for the three calls:
 
-- Direct ShieldAbility: [complete]
-- GameAbility base reference: [complete]
-- Direct HealAbility: [complete]
+- Direct ShieldAbility: 20[complete]
+- GameAbility base reference: 0[complete]
+- Direct HealAbility: 15[complete]
 
 Actual output:
 
 ```text
-[paste the three labelled result lines]
+Game Ability lab
+
+Direct: Shield power: 20
+Base view: Generic Ability
+
+Second type: Healing points: 15
 ```
 
-Why does the base reference use that function body? [one or two sentences]
+Why does the base reference use that function body? to be able to use the pointers data [one or two sentences]
 
 ## 03 · Virtual calls and override
 
 After adding `virtual` in `GameAbility` and `override` to both concrete classes:
 
-Expected base-reference result: [complete before running]
+Expected base-reference result: 20 [complete before running]
 
-Actual base-reference result: [complete after running]
+Actual base-reference result: 20 [complete after running]
 
 Which part of this declaration must match the base to make the override valid?
 
 ```cpp
 void activate() const override;
 ```
-
+const
 [one sentence]
 
-If you attempted the build-only `const` mismatch: first useful diagnostic or concise explanation: [complete / not attempted]
+If you attempted the build-only `const` mismatch: first useful diagnostic or concise explanation: [not attempted]
 
 - [ ] The original matching declaration has been restored.
 
@@ -86,13 +91,13 @@ What is the purpose of the following declaration?
 ```cpp
 virtual void activate() const = 0;
 ```
-
+it makes the declaration aabstract, this stops the object from fully constructing
 [one or two sentences]
 
 Which of the following may be a complete object? Record the explanation.
 
-- `GameAbility generic{10};` — [allowed / rejected] because [complete]
-- `ShieldAbility shield{20};` — [allowed / rejected] because [complete]
+- `GameAbility generic{10};` — [rejected] because the activate declaration is abstract so an object cannot be properly built[complete]
+- `ShieldAbility shield{20};` — [allowed] because it fulfils the requirements[complete]
 
 - [ ] The temporary abstract-object build-only experiment has been removed.
 - [ ] The remaining valid program builds.
@@ -104,18 +109,20 @@ One `HealAbility{7}` is created with `new` and owned through `GameAbility*`.
 Expected destructor messages after the matching `delete`:
 
 ```text
-[complete before running]
+-HealAbility
+-GameAbility
 ```
 
 Observed two-line destructor trace:
 
 ```text
-[complete after running]
+-HealAbility
+-GameAbility
 ```
 
-Why does the base destructor need to be virtual for this deletion? [one sentence]
+Why does the base destructor need to be virtual for this deletion? because the object is derived from a non-virtual public base. [one sentence]
 
-Why should you **not** delete a pointer that merely refers to a local `ShieldAbility`? [one sentence]
+Why should you **not** delete a pointer that merely refers to a local `ShieldAbility`? they are only borrowed views [one sentence]
 
 ## 06 · Generic runner
 
@@ -123,20 +130,21 @@ Your runner should **not** name the concrete classes. It works through the GameA
 
 Given the three slots `&shield`, `nullptr`, `&heal`:
 
-Predicted number of activations: [complete]
+Predicted number of activations: 2[complete]
 
-Actual number: [complete]
+Actual number: 2[complete]
 
-Were shield and heal's stored powers unchanged? [yes / no]
+Were shield and heal's stored powers unchanged? [yes]
 
-Boundary calls:
+Boundary calls: 20 15
 
 | Call | Predicted | Actual |
 |---|---|---|
 | `activateReady(nullptr, 0)` | [complete] | [complete] |
 | `activateReady(nullptr, 1)` | [complete] | [complete] |
 
-Why must the runner check a slot for `nullptr` before calling `power()` or `activate()`? [one sentence]
+Why must the runner check a slot for `nullptr` before calling `power()` or `activate()`? 
+To check if the array is active or not. [one sentence]
 
 Why can a third concrete ability join the array without a new branch in `Runner.cpp`? [one sentence]
 
@@ -145,12 +153,31 @@ Why can a third concrete ability join the array without a new branch in `Runner.
 Paste your final console transcript, or provide an agreed accessible text equivalent:
 
 ```text
-[paste the final console output]
+Game Ability lab
+
+Direct: Shield power: 20
+Base view: Shield power: 20
+Second type: Healing points: 15
+
+
+Ability runnner
+Shield power: 20Healing points: 15
+
+Activated: 2
+
+Powers: -HealAbility
+-GameAbility
+-GameAbility
+
+Owned action
+Healing points: 7
+-HealAbility
+-GameAbility
 ```
 
-Does it match the practical's published final output? [yes / no]
+Does it match the practical's published final output? [no]
 
-If no, record the remaining difference: [complete / not applicable]
+If no, record the remaining difference: power() did not show shield and heal actual power. [complete]
 
 ## One real problem I fixed (optional)
 
@@ -183,4 +210,4 @@ My extra output (if attempted): [complete / not attempted]
 - [ ] Temporary deliberate compilation failures have been removed.
 - [ ] The final console output matches the published example.
 
-One concept I can now explain without looking at the code: [complete]
+One concept I can now explain without looking at the code: none [complete]
