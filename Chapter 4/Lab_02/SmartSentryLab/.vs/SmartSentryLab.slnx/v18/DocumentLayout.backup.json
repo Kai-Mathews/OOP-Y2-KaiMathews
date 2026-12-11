@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|solutionrelative:SmartSentryLab\\Score.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|solutionrelative:SmartSentryLab\\Score.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|solutionrelative:SmartSentryLab\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|solutionrelative:SmartSentryLab\\Bot.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{03C15F0D-4423-4008-9D93-96B47E6E4F67}|SmartSentryLab\\SmartSentryLab.vcxproj|solutionrelative:SmartSentryLab\\Bot.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bot.cpp",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.cpp",
+              "RelativeDocumentMoniker": "SmartSentryLab\\Bot.cpp",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.cpp",
+              "RelativeToolTip": "SmartSentryLab\\Bot.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T19:13:36.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Score.h",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.h",
+              "RelativeDocumentMoniker": "SmartSentryLab\\Score.h",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.h",
+              "RelativeToolTip": "SmartSentryLab\\Score.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-11T19:04:10.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bot.h",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.h",
+              "RelativeDocumentMoniker": "SmartSentryLab\\Bot.h",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Bot.h",
+              "RelativeToolTip": "SmartSentryLab\\Bot.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-11T19:04:03.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Main.cpp",
+              "RelativeDocumentMoniker": "SmartSentryLab\\Main.cpp",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Main.cpp",
+              "RelativeToolTip": "SmartSentryLab\\Main.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T19:03:42.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Score.cpp",
+              "DocumentMoniker": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.cpp",
+              "RelativeDocumentMoniker": "SmartSentryLab\\Score.cpp",
+              "ToolTip": "C:\\Users\\kkmat\\Documents\\OOP-Y2-KaiMathews\\Chapter 4\\Lab_02\\SmartSentryLab\\SmartSentryLab\\Score.cpp*",
+              "RelativeToolTip": "SmartSentryLab\\Score.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T19:03:52.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

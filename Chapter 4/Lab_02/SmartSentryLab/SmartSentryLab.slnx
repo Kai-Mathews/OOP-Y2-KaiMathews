@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SmartSentryLab/SmartSentryLab.vcxproj" Id="03c15f0d-4423-4008-9d93-96b47e6e4f67" />
+</Solution>
