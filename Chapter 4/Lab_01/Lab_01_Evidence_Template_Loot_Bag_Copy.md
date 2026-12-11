@@ -68,7 +68,7 @@ It still holds it's old value.
 
 ## 04 · Deep-copy assignment
 
-Before running, predict the result after `target = source;` followed by changing target slot 0:
+Before running, predict the result after `target = source;` followed by changing target slot 0: 77
 
 - Source slot 0: [complete]
 - Target slot 0: [complete]
@@ -93,20 +93,22 @@ Why is the old destination allocation kept alive during preparation? [one senten
 
 In `target = *alias;`, the pointer `alias` already refers to `target`.
 
-- Predicted target slot 0: [complete]
+- Predicted target slot 0: 9[complete]
 - Actual target slot 0: [complete]
 
-What are the expressions used to identify self-assignment? [complete]
+What are the expressions used to identify self-assignment? target [complete]
 
 ## 06 · Copy construction
 
-In `LootBag copied = source;`, is the destination being **created** or **assigned to**? [complete]
+In `LootBag copied = source;`, is the destination being **created** or **assigned to**? 
+created
+[complete]
 
 Predict, then record the two second-slot values after changing only the copy:
 
-- Original: [complete]
-- Copy: [complete]
-- Independent storage check: [true / false]
+- Original: 20 [complete]
+- Copy: 5 [complete]
+- Independent storage check: [true]
 
 Actual output:
 
@@ -118,9 +120,9 @@ Why does the copy constructor not release an old destination array? [one sentenc
 
 ## 07 · Chaining and a copied function parameter
 
-For `a = b = c;`, which assignment is evaluated first? [complete]
+For `a = b = c;`, which assignment is evaluated first? a = b[complete]
 
-After c's first slot has been set to 88:
+After c's first slot has been set to 88: 
 
 - a slot 0: [complete]
 - b slot 0: [complete]
